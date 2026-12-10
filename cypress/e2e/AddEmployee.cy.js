@@ -80,6 +80,8 @@ describe("navigation Test to PIM page and Click Add Employee Button", () => {
 
     cy.wait(5000); // Wait for 5 seconds (2000ms)
 
+    
+
     pp.validateEmployeeDetails(
       "/pim/viewPersonalDetails",
       firstName,
@@ -87,8 +89,12 @@ describe("navigation Test to PIM page and Click Add Employee Button", () => {
       middleName
     );
 
+    
+
     pp.validateLoginDetails(userName, passWord, firstName, lastName);
   });
+
+  
 
   it("Add Employee Details with or without Optional fields and Create Login Credentials with status disabled", () => {
     const firstName = faker.person.firstName();
