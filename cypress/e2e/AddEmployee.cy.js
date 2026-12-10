@@ -80,8 +80,6 @@ describe("navigation Test to PIM page and Click Add Employee Button", () => {
 
     cy.wait(5000); // Wait for 5 seconds (2000ms)
 
-    
-
     pp.validateEmployeeDetails(
       "/pim/viewPersonalDetails",
       firstName,
