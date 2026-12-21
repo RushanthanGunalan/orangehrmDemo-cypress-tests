@@ -14,7 +14,7 @@ describe("navigation Test to Sub sections of Admin Page", () => {
     ln.setPassword("admin123");
     ln.clickSubmit();
     ap.verifyAdminPageisLoaded();
-    //
+    
   });
   
   
